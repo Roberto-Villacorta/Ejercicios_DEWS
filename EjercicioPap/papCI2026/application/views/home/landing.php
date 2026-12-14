@@ -3,4 +3,3 @@
     <button onclick="window.location.href='<?= base_url() . 'pais' ?>'">País</button>
     <button onclick="window.location.href='<?= base_url() . 'aficion' ?>'">Afición</button>
     <button onclick="window.location.href='<?= base_url() . 'persona' ?>'">Persona</button>
-</div>
